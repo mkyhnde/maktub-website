@@ -23,14 +23,15 @@ img{-webkit-user-drag:none;user-drag:none;-webkit-user-select:none;user-select:n
 #top>header>a{font-size:24px!important}
 #top{padding-top:76px}
 section[id]{scroll-margin-top:72px}
-@media(max-width:640px){#top>header{padding:14px 20px!important;gap:10px!important}#top>header nav{gap:10px 14px!important;letter-spacing:.1em!important;font-size:11px!important}#top>header nav a[hreflang]{padding-left:12px!important}}@media(max-width:480px){#top>header nav a[hreflang]{position:absolute;top:18px;right:20px;border-left:0!important;padding-left:0!important}#top{padding-top:96px}section[id]{scroll-margin-top:96px}[style*="border-left: 1px solid #cfc6b8"]{border-left:0!important;padding-left:0!important}}
-#top{background:linear-gradient(180deg,rgba(18,19,17,.72) 0%,rgba(18,19,17,.55) 45%,rgba(18,19,17,.85) 100%),url("../images/glacier.jpg") center 40%/cover no-repeat #1c1a17;background-size:cover;background-size:100% 1400px, max(100%, 1800px) auto;background-position:center top, center -60px}
+@media(max-width:640px){.hero-first{min-height:calc(100vh - 100px)!important;min-height:calc(100svh - 100px)!important}#top>header{padding:14px 20px!important;gap:10px!important}#top>header nav{gap:10px 14px!important;letter-spacing:.1em!important;font-size:11px!important}#top>header nav .lang{padding-left:12px!important;gap:12px!important}}@media(max-width:480px){#top>header nav .lang{position:absolute;top:18px;right:20px;border-left:0!important;padding-left:0!important}#top{padding-top:96px}section[id]{scroll-margin-top:96px}[style*="border-left: 1px solid #cfc6b8"]{border-left:0!important;padding-left:0!important}}
+#top{background:linear-gradient(180deg,rgba(18,19,17,.72) 0%,rgba(18,19,17,.55) 45%,rgba(18,19,17,.85) 100%),url("../images/glacier.jpg") center 40%/cover no-repeat #1c1a17;background-size:cover;background-size:100% 1400px, max(100%, 1800px) auto;background-size:100% calc(100vh + 900px), max(100%, 1800px, calc(150vh + 900px)) auto;background-position:center top, center -60px}
 p{text-align:justify;text-align-last:left}
 [style*="text-align: center"] p{text-align-last:center}
 </style>
 <style>html{scroll-behavior:smooth}</style>
 <link rel="alternate" hreflang="en" href="https://maktub.is/">
 <link rel="alternate" hreflang="de" href="https://maktub.is/de/">
+<link rel="alternate" hreflang="ro" href="https://maktub.is/ro/">
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; font-weight: 300; color: #1c1a17; background: #f4f0e8; width: 100%">
@@ -45,16 +46,18 @@ p{text-align:justify;text-align-last:left}
 <a href="#about" style="text-decoration: none; color: #d6cfc4">ÜBER UNS</a>
 <a href="#partners" style="text-decoration: none; color: #d6cfc4">PARTNER</a>
 <a href="#contact" style="text-decoration: none; color: #d6cfc4">KONTAKT</a>
-<a href="/" hreflang="en" lang="en" title="English" style="text-decoration: none; color: #c9a45c; border-left: 1px solid #5a5247; padding-left: 18px">EN</a>
+<span class="lang" style="display: flex; gap: 16px; border-left: 1px solid #5a5247; padding-left: 18px"><a href="/" hreflang="en" lang="en" title="English" style="text-decoration: none; color: #c9a45c">EN</a><a href="/ro/" hreflang="ro" lang="ro" title="Română" style="text-decoration: none; color: #c9a45c">RO</a></span>
 </nav>
 </header>
-<div style="max-width: 1100px; margin: 0 auto; padding: 44px 40px 150px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<div style="max-width: 1100px; margin: 0 auto; padding: 0 40px 150px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<div class="hero-first" style="width: 100%; box-sizing: border-box; min-height: calc(100vh - 76px); min-height: calc(100svh - 76px); padding: 24px 0 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px">
 <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.28em; color: #b5ab9c">UNSERE PHILOSOPHIE</div>
 <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: clamp(52px, 7.4vw, 108px); line-height: 1.02; letter-spacing: -0.01em">Und jedem Anfang wohnt ein Zauber inne.</h1>
 <div style="width: 56px; height: 1px; background: #8c8070"></div>
 <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.28em; color: #b5ab9c">HERMANN HESSE</div>
-<p lang="ar" dir="rtl" style="margin: 28px 0 0; font-family: Amiri, serif; font-size: clamp(44px, 5vw, 64px); line-height: 1.2; color: #c9a45c; background: linear-gradient(180deg, #e6c98a 0%, #c9a45c 55%, #a8843f 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none">مكتوب</p>
+<p lang="ar" dir="rtl" style="margin: 20px 0 0; font-family: Amiri, serif; font-size: clamp(44px, 5vw, 64px); line-height: 1.2; color: #c9a45c; background: linear-gradient(180deg, #e6c98a 0%, #c9a45c 55%, #a8843f 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none">مكتوب</p>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(26px, 3vw, 38px); letter-spacing: 0.02em; color: #a9c2b4">Maktub. Es steht geschrieben.</p>
+</div>
 <p style="margin: 0; max-width: 620px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.5; color: #f4f0e8">Wir haben uns in der Wüste Sinai kennengelernt. Alles, was danach kam, unsere Liebe und das Leben und die Arbeit, die wir heute teilen, stand seit jenem ersten Tag in der Stille der Wüste geschrieben. Maktub.</p>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 18px; color: #b5ab9c">Andreea &amp; Matthias, 5. Dezember 2026</p>
 </div>

@@ -284,9 +284,10 @@ function restore(){var d;try{d=JSON.parse(sessionStorage.getItem(K));sessionStor
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',restore);else restore()})();</script>
 <style>.rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}</style>
 <script>(function(){if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var sel='section:not(#top) h2,section:not(#top) h3,section:not(#top) p,section:not(#top) img,section:not(#top) form,.wf-card,figure>img,figure>div';
+var sel='#top .hero-first~p,section:not(#top) h2,section:not(#top) h3,section:not(#top) p,section:not(#top) img,section:not(#top) form,.wf-card,figure>img,figure>div';
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:0.08});
 function init(){var h=window.innerHeight;Array.prototype.forEach.call(document.querySelectorAll(sel),function(el){if(el.closest('.rv'))return;if(el.getBoundingClientRect().top>h){el.classList.add('rv');io.observe(el)}})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,0)});else setTimeout(init,0)})();</script>
+<style>@media (prefers-reduced-motion:no-preference){@keyframes hin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}@keyframes hfade{from{opacity:0}to{opacity:1}}#top .hero-first>*,#top.wf>div>*{animation:hin 1.2s cubic-bezier(.2,.7,.2,1) backwards}#top .hero-first>*:nth-child(1),#top.wf>div>*:nth-child(1){animation-delay:0.20s}#top .hero-first>*:nth-child(2),#top.wf>div>*:nth-child(2){animation-delay:0.36s}#top .hero-first>*:nth-child(3),#top.wf>div>*:nth-child(3){animation-delay:0.52s}#top .hero-first>*:nth-child(4),#top.wf>div>*:nth-child(4){animation-delay:0.68s}#top .hero-first>*:nth-child(5),#top.wf>div>*:nth-child(5){animation-delay:0.84s}#top .hero-first>*:nth-child(6),#top.wf>div>*:nth-child(6){animation-delay:1.00s}#top .hero-first>*:nth-child(7),#top.wf>div>*:nth-child(7){animation-delay:1.16s}#top .hero-first>*:nth-child(8),#top.wf>div>*:nth-child(8){animation-delay:1.32s}#top>header{animation:hfade 1.2s ease .1s backwards}}</style>
 </body>
 </html>

@@ -276,5 +276,7 @@ p{text-align:justify;text-align-last:left}
 
 </div>
 <script>document.addEventListener("contextmenu",function(e){if(e.target.tagName==="IMG")e.preventDefault()});document.addEventListener("dragstart",function(e){if(e.target.tagName==="IMG")e.preventDefault()});</script>
+<style>#top>header{transition:transform .35s ease}#top>header.nav-hidden{transform:translateY(-100%)}@media(prefers-reduced-motion:reduce){#top>header{transition:none}}</style>
+<script>(function(){var h=document.querySelector('#top>header');if(!h)return;var y=window.scrollY,t=false;window.addEventListener('scroll',function(){if(t)return;t=true;requestAnimationFrame(function(){var n=window.scrollY,d=n-y;if(n<80||d<-6){h.classList.remove('nav-hidden')}else if(d>6){h.classList.add('nav-hidden')}if(Math.abs(d)>6)y=n;t=false})},{passive:true});h.addEventListener('focusin',function(){h.classList.remove('nav-hidden')})})();</script>
 </body>
 </html>

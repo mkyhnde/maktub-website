@@ -283,5 +283,11 @@ p{text-align:left;text-align-last:left}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a');if(!a)return;var y=window.scrollY,s=secs(),i=0,f=0;for(var k=0;k<s.length;k++){var top=s[k].getBoundingClientRect().top+y;if(top<=y+1){i=k;f=(y-top)/Math.max(s[k].offsetHeight,1)}}try{sessionStorage.setItem(K,JSON.stringify({t:new URL(a.href,location.href).pathname,i:i,f:f,top:y<5}))}catch(x){}});
 function restore(){var d;try{d=JSON.parse(sessionStorage.getItem(K));sessionStorage.removeItem(K)}catch(x){return}if(!d||d.t!==location.pathname||d.top)return;var s=secs()[d.i];if(!s)return;var go=function(){var top=s.getBoundingClientRect().top+window.scrollY;window.scrollTo({top:top+d.f*s.offsetHeight,behavior:'instant'})};go();window.addEventListener('load',go)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',restore);else restore()})();</script>
+<style>.rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}</style>
+<script>(function(){if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var sel='section:not(#top) h2,section:not(#top) h3,section:not(#top) p,section:not(#top) img,section:not(#top) form,.wf-card,figure>img,figure>div';
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:0.08});
+function init(){var h=window.innerHeight;Array.prototype.forEach.call(document.querySelectorAll(sel),function(el){if(el.closest('.rv'))return;if(el.getBoundingClientRect().top>h){el.classList.add('rv');io.observe(el)}})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,0)});else setTimeout(init,0)})();</script>
 </body>
 </html>

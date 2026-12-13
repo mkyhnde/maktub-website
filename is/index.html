@@ -235,7 +235,6 @@ p{text-align:left;text-align-last:left}
 </div>
 </section>
 
-<div class="mtn" aria-hidden="true" style="line-height: 0; display: flex; justify-content: center; padding: 40px 24px 0; overflow: hidden"><img src="../images/vestrahorn-ink.png" alt="" style="display: block; width: min(1100px, 100%); height: auto"></div>
 <!-- CONTACT -->
 <section id="contact" style="background: #1c1a17; color: #f4f0e8">
 <div style="max-width: 1000px; margin: 0 auto; padding: 90px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
@@ -300,10 +299,6 @@ if(Math.abs(r2.width-r.width)>2||Math.abs(r2.height-r.height)>2){w.parentNode.in
 im.dataset.px=1;items.push(im)});upd()}
 var tk=false;function upd(){tk=false;var vh=window.innerHeight;items.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=(vh-r.top)/(vh+r.height);im.style.transform='translateY('+((0.5-p)*10).toFixed(2)+'%) scale(1.15)'})}
 window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});window.addEventListener('resize',upd);if(document.readyState==='complete')setup();else window.addEventListener('load',setup)})();</script>
-<script>(function(){var m=document.querySelector('.mtn');if(!m)return;var im=m.querySelector('img');
-if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var tk=false;function upd(){tk=false;var b=m.getBoundingClientRect(),vh=window.innerHeight,p=Math.max(0,Math.min(1,(vh-b.top)/(b.height+vh*0.35)));var e=1-Math.pow(1-p,2);
-im.style.clipPath='inset('+((1-e)*100).toFixed(2)+'% 0 0 0)';im.style.transform='translateY('+((1-e)*24).toFixed(1)+'px)'}
-window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});window.addEventListener('resize',upd);upd()})();</script>
+
 </body>
 </html>

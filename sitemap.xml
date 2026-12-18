@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://maktub.is/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maktub.is/"/>
+    <xhtml:link rel="alternate" hreflang="is" href="https://maktub.is/is/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://maktub.is/de/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://maktub.is/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maktub.is/"/>
+  </url>
+  <url>
+    <loc>https://maktub.is/is/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maktub.is/"/>
+    <xhtml:link rel="alternate" hreflang="is" href="https://maktub.is/is/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://maktub.is/de/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://maktub.is/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maktub.is/"/>
+  </url>
+  <url>
+    <loc>https://maktub.is/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maktub.is/"/>
+    <xhtml:link rel="alternate" hreflang="is" href="https://maktub.is/is/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://maktub.is/de/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://maktub.is/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maktub.is/"/>
+  </url>
+  <url>
+    <loc>https://maktub.is/ro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maktub.is/"/>
+    <xhtml:link rel="alternate" hreflang="is" href="https://maktub.is/is/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://maktub.is/de/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://maktub.is/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maktub.is/"/>
+  </url>
+  <url>
+    <loc>https://maktub.is/westfjords/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maktub.is/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="is" href="https://maktub.is/is/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://maktub.is/de/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://maktub.is/ro/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maktub.is/westfjords/"/>
+  </url>
+  <url>
+    <loc>https://maktub.is/is/westfjords/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maktub.is/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="is" href="https://maktub.is/is/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://maktub.is/de/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://maktub.is/ro/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maktub.is/westfjords/"/>
+  </url>
+  <url>
+    <loc>https://maktub.is/de/westfjords/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maktub.is/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="is" href="https://maktub.is/is/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://maktub.is/de/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://maktub.is/ro/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maktub.is/westfjords/"/>
+  </url>
+  <url>
+    <loc>https://maktub.is/ro/westfjords/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maktub.is/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="is" href="https://maktub.is/is/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://maktub.is/de/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://maktub.is/ro/westfjords/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maktub.is/westfjords/"/>
+  </url>
+</urlset>

@@ -255,12 +255,12 @@ p{text-align:left;text-align-last:left}
 </div>
 <details id="write" style="width: 100%; max-width: 640px; margin-top: 28px">
 <summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; min-height: 50px; padding: 0 32px; border: 1px solid #8c8070; color: #f4f0e8; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.2em">SAU TRIMITE UN MESAJ AICI</summary>
-<form action="https://formsubmit.co/matthias@maktub.is" method="POST" style="display: flex; flex-direction: column; gap: 26px; margin-top: 48px; text-align: left">
-<input type="hidden" name="_subject" value="Mesaj nou de pe maktub.is/ro">
-<input type="hidden" name="_cc" value="andreea@maktub.is">
-<input type="hidden" name="_template" value="box">
-<input type="hidden" name="_next" value="https://maktub.is/ro/multumim.html">
-<input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off">
+<form action="https://api.web3forms.com/submit" data-next="https://maktub.is/ro/multumim.html" class="w3f" method="POST" style="display: flex; flex-direction: column; gap: 26px; margin-top: 48px; text-align: left">
+<input type="hidden" name="access_key" value="3c627a3b-a609-4387-b772-cc288b0b749a">
+<input type="hidden" name="subject" value="Mesaj nou de pe maktub.is/ro">
+<input type="hidden" name="from_name" value="maktub.is">
+<input type="hidden" name="redirect" value="https://maktub.is/ro/multumim.html">
+<input type="checkbox" name="botcheck" style="display: none" tabindex="-1" autocomplete="off">
 <label style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.22em; color: #b5ab9c">NUME</span><input type="text" name="name" required autocomplete="name" style="width: 100%; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #5a5247; color: #f4f0e8; font-family: 'Inter', sans-serif; font-weight: 300; font-size: 17px; padding: 14px 2px; outline: none"></label>
 <label style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.22em; color: #b5ab9c">EMAIL</span><input type="email" name="email" required autocomplete="email" style="width: 100%; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #5a5247; color: #f4f0e8; font-family: 'Inter', sans-serif; font-weight: 300; font-size: 17px; padding: 14px 2px; outline: none"></label>
 <label style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.22em; color: #b5ab9c">MESAJ</span><textarea name="message" required rows="5" style="width: 100%; box-sizing: border-box; background: transparent; border: 0; border-bottom: 1px solid #5a5247; color: #f4f0e8; font-family: 'Inter', sans-serif; font-weight: 300; font-size: 17px; padding: 14px 2px; outline: none; resize: vertical; line-height: 1.6"></textarea></label>
@@ -308,5 +308,10 @@ im.dataset.px=1;items.push(im)});upd()}
 var tk=false;function upd(){tk=false;var vh=window.innerHeight;items.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=(vh-r.top)/(vh+r.height);im.style.transform='translateY('+((0.5-p)*10).toFixed(2)+'%) scale(1.15)'})}
 window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});window.addEventListener('resize',upd);if(document.readyState==='complete')setup();else window.addEventListener('load',setup)})();</script>
 
+<script>
+(function(){if(!window.fetch||!window.FormData)return;document.querySelectorAll('form.w3f').forEach(function(f){var b=f.querySelector('button[type=submit]'),lbl=b.textContent,msg=document.createElement('p');msg.setAttribute('role','alert');msg.hidden=true;msg.style.cssText='margin:8px 0 0;font-size:14px;color:#e3a59a;text-align:center';b.parentNode.insertBefore(msg,b.nextSibling);
+f.addEventListener('submit',function(ev){ev.preventDefault();if(f.botcheck&&f.botcheck.checked)return;b.disabled=true;b.textContent='SE TRIMITE …';msg.hidden=true;var d=new FormData(f);d.delete('redirect');
+fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:d}).then(function(r){return r.json().then(function(j){if(!r.ok||!j.success)throw new Error(j.message||r.status);window.location.href=f.getAttribute('data-next');})}).catch(function(){b.disabled=false;b.textContent=lbl;msg.textContent='Ne pare rău, ceva nu a funcționat. Te rugăm să încerci din nou sau să scrii la matthias@maktub.is.';msg.hidden=false;});});});})();
+</script>
 </body>
 </html>
